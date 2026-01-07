@@ -8,6 +8,8 @@ function DessertsCard() {
                     <div>
                         <img src={item.image.desktop} alt={item.name} />
                         <button>Add to Cart</button>
+                        <h3>{item.name}</h3>
+                        <p>{item.price}</p>
                     </div>
                 </div>
             ))}
